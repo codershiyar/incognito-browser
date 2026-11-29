@@ -81,7 +81,7 @@ Get-FileHash .\IncognitoBrowserSetup.exe -Algorithm SHA256
 It should read:
 
 ```
-e8c2d8bfd857bcbbfe68e9e3af5d649632351f11ad52fd2292925fa7ecafd82f
+228271fe5aff9e5f16d4bda66c4853f5d10d305d459d31d050b1d0d0390ed186
 ```
 
 The installer needs no administrator rights. It installs for your user only,
