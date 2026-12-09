@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Incognito Browser</title>
-<meta name="description" content="Incognito Browser is a private browser with no history. Built-in ad blocker and pop-up blocker. Fast, light and free for Windows and Android.">
-<meta name="keywords" content="incognito browser, private browser, no history browser, browser with no history, private browsing, ad blocker, tracker blocker, pop-up blocker, Windows browser, Android browser, fast browser, lightweight browser">
+<meta name="description" content="Incognito Browser is a private browser with no history. Built-in ad blocker and pop-up blocker. Fast, light and free for Windows, Mac and Android.">
+<meta name="keywords" content="incognito browser, private browser, no history browser, browser with no history, private browsing, ad blocker, tracker blocker, pop-up blocker, Windows browser, Mac browser, Android browser, fast browser, lightweight browser">
 <link rel="canonical" href="https://getincognitobrowser.com/">
 <link rel="alternate" hreflang="en" href="https://getincognitobrowser.com/">
 <link rel="alternate" hreflang="ar" href="https://getincognitobrowser.com/ar/">
 <link rel="alternate" hreflang="x-default" href="https://getincognitobrowser.com/">
 <link rel="icon" href="assets/favicon.png">
 <meta property="og:title" content="Incognito Browser">
-<meta property="og:description" content="Incognito Browser is a private browser with no history. Built-in ad blocker and pop-up blocker. Fast, light and free for Windows and Android.">
+<meta property="og:description" content="Incognito Browser is a private browser with no history. Built-in ad blocker and pop-up blocker. Fast, light and free for Windows, Mac and Android.">
 <meta property="og:image" content="assets/icon.png">
 <meta name="theme-color" content="#06090A">
 <meta name="google-site-verification" content="vZNQ6YgxxEexzBP8ed0nnpJqwfnbEFD1whMXVsdh-P4" />
@@ -21,9 +21,9 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Incognito Browser",
-  "description": "Incognito Browser is a private browser with no history. Built-in ad blocker and pop-up blocker. Fast, light and free for Windows and Android.",
+  "description": "Incognito Browser is a private browser with no history. Built-in ad blocker and pop-up blocker. Fast, light and free for Windows, Mac and Android.",
   "applicationCategory": "BrowserApplication",
-  "operatingSystem": "Windows 10, Windows 11, Android 8.0 and up",
+  "operatingSystem": "Windows 10, Windows 11, macOS 12 and up, Android 8.0 and up",
   "url": "https://getincognitobrowser.com/",
   "author": { "@type": "Person", "name": "Coder Shiyar" },
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -325,7 +325,7 @@
   }
   /* The download buttons jump to their own card; this keeps its title
      clear of the sticky menu bar. */
-  #windows, #android { scroll-margin-top: 84px; }
+  #windows, #mac, #android { scroll-margin-top: 84px; }
   .card {
     border: 1px solid var(--line); border-radius: 16px;
     background: var(--surface); padding: 30px 28px 32px;
@@ -390,7 +390,7 @@
 <header id="top">
   <div class="wrap hero">
     <div>
-      <span class="label">Windows &amp; Android</span>
+      <span class="label">Windows, Mac &amp; Android</span>
       <div class="hero-line">Browse like you were <em>never here</em>.</div>
       <p>Incognito Browser is a private browser for people who care about
          their privacy. It leaves no history behind, and has a built-in
@@ -400,6 +400,10 @@
         <a class="btn btn-primary" href="#windows">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
           Download for Windows
+        </a>
+        <a class="btn btn-ghost" href="#mac">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+          Mac
         </a>
         <a class="btn btn-ghost" href="#android">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>
@@ -570,6 +574,26 @@
         </div>
       </div>
 
+      <div class="card" id="mac">
+        <h3>Mac</h3>
+        <p>For Macs with an Apple chip and for Macs with Intel. Open the
+           file and drag Incognito Browser to Applications. To remove it
+           later, choose <em>Uninstall Incognito Browser</em> in its own
+           menu: that also takes your settings and favorites away.</p>
+        <div class="spec">
+          <span>version <b>1.1.17</b></span>
+          <span>as a disk image <b>24.1 MB</b>, no account needed</span>
+          <span>macOS 12 Monterey and up</span>
+          <span class="hash">disk image sha256 <b>9fadd46c074c75123271c3603c841ec2d65df1a7546c09bb4b11dad6f90831c4</b></span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="download/IncognitoBrowser.dmg" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+            Download for Mac
+          </a>
+        </div>
+      </div>
+
       <div class="card" id="android">
         <h3>Android</h3>
         <p>Phones and tablets running Android 8 and up. Take it from Google
@@ -607,6 +631,16 @@
        settings screen. Switch it on for whichever app you downloaded with,
        go back, and the install carries on. Android asks that of everything
        that does not come from a store.</p>
+
+    <p class="note"><strong>The Mac asks once, the first time.</strong>
+       macOS says it cannot check the app, because it is not yet checked
+       by Apple (that needs a paid Apple account). Open it once and close
+       the message. Then open <em>System Settings</em>, go to
+       <em>Privacy &amp; Security</em>, scroll down and click
+       <em>Open Anyway</em> next to Incognito Browser, and confirm with
+       your password. After that it opens like any other app. To check the
+       file is the one published here, compare its SHA-256 with the value
+       above using <code>shasum -a 256</code> in Terminal.</p>
 
     <p class="note"><strong>The installer warns you the first time.</strong>
        Windows says the publisher is unknown, because this app has no paid

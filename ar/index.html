@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>متصفح سري بدون إعلانات ولا تجسس | Incognito Browser</title>
-<meta name="description" content="متصفح سري مجاني لأندرويد وويندوز: لا يحفظ السجل، يمنع الإعلانات والنوافذ المنبثقة، ويحذف كل شيء عند الإغلاق.">
+<meta name="description" content="متصفح سري مجاني لأندرويد وويندوز وماك: لا يحفظ السجل، يمنع الإعلانات والنوافذ المنبثقة، ويحذف كل شيء عند الإغلاق.">
 <link rel="canonical" href="https://getincognitobrowser.com/ar/">
 <link rel="alternate" hreflang="en" href="https://getincognitobrowser.com/">
 <link rel="alternate" hreflang="ar" href="https://getincognitobrowser.com/ar/">
@@ -12,7 +12,7 @@
 <link rel="icon" href="../assets/favicon.png">
 <link rel="preload" href="../assets/fonts/readex-pro-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:title" content="متصفح سري بدون إعلانات ولا تجسس">
-<meta property="og:description" content="متصفح سري مجاني لأندرويد وويندوز: لا يحفظ السجل، يمنع الإعلانات والنوافذ المنبثقة، ويحذف كل شيء عند الإغلاق.">
+<meta property="og:description" content="متصفح سري مجاني لأندرويد وويندوز وماك: لا يحفظ السجل، يمنع الإعلانات والنوافذ المنبثقة، ويحذف كل شيء عند الإغلاق.">
 <meta property="og:image" content="https://getincognitobrowser.com/assets/icon.png">
 <meta property="og:locale" content="ar_AR">
 <meta name="theme-color" content="#06090A">
@@ -23,9 +23,9 @@
   "name": "Incognito Browser",
   "alternateName": "متصفح سري",
   "inLanguage": "ar",
-  "description": "متصفح سري مجاني لأندرويد وويندوز: لا يحفظ السجل، يمنع الإعلانات والنوافذ المنبثقة، ويحذف كل شيء عند الإغلاق.",
+  "description": "متصفح سري مجاني لأندرويد وويندوز وماك: لا يحفظ السجل، يمنع الإعلانات والنوافذ المنبثقة، ويحذف كل شيء عند الإغلاق.",
   "applicationCategory": "BrowserApplication",
-  "operatingSystem": "Windows 10, Windows 11, Android 8.0 and up",
+  "operatingSystem": "Windows 10, Windows 11, macOS 12 and up, Android 8.0 and up",
   "url": "https://getincognitobrowser.com/ar/",
   "author": { "@type": "Person", "name": "Coder Shiyar" },
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -347,7 +347,7 @@
   }
   /* The download buttons jump to their own card; this keeps its title
      clear of the sticky menu bar. */
-  #windows, #android { scroll-margin-top: 84px; }
+  #windows, #mac, #android { scroll-margin-top: 84px; }
   .card {
     border: 1px solid var(--line); border-radius: 16px;
     background: var(--surface); padding: 30px 28px 32px;
@@ -414,7 +414,7 @@
 <header id="top">
   <div class="wrap hero">
     <div>
-      <span class="label">لويندوز وأندرويد</span>
+      <span class="label">لويندوز وماك وأندرويد</span>
       <h1 class="hero-line">تصفح بأمان <em>بدون إعلانات ولا تجسس</em>.</h1>
       <p>متصفح سري مجاني، كل تبويب فيه يعمل مثل وضع التصفح المتخفي دون أن
          تفعّله بنفسك. لا يحفظ أي سجل لما تتصفحه، ويحجب تلقائيا الإعلانات
@@ -424,6 +424,10 @@
         <a class="btn btn-primary" href="#windows">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
           تحميل لويندوز
+        </a>
+        <a class="btn btn-ghost" href="#mac">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+          ماك
         </a>
         <a class="btn btn-ghost" href="#android">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>
@@ -586,6 +590,26 @@
         </div>
       </div>
 
+      <div class="card" id="mac">
+        <h3>ماك</h3>
+        <p>لأجهزة ماك بشريحة Apple وبمعالج Intel. افتح الملف واسحب
+           المتصفح إلى مجلد التطبيقات. ولحذفه لاحقا اختر
+           <em>إزالة المتصفح</em> <span class="keep">(Uninstall Incognito Browser)</span>
+           من قائمته، فيحذف معه إعداداتك ومفضلاتك أيضا.</p>
+        <div class="spec">
+          <span>الإصدار <b>1.1.17</b></span>
+          <span>ملف DMG <b>24.1 ميغابايت</b>، بدون حساب</span>
+          <span>macOS 12 Monterey وما بعده</span>
+          <span class="hash">sha256 للملف <b>9fadd46c074c75123271c3603c841ec2d65df1a7546c09bb4b11dad6f90831c4</b></span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="../download/IncognitoBrowser.dmg" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+            تحميل لماك
+          </a>
+        </div>
+      </div>
+
       <div class="card" id="android">
         <h3>أندرويد</h3>
         <p>للهواتف والأجهزة اللوحية بنظام أندرويد 8 وما بعده. من Google Play
@@ -621,6 +645,14 @@
        فعّل «السماح من هذا المصدر» للتطبيق الذي نزّلت منه الملف (مثل Chrome)،
        ثم ارجع وسيكتمل التثبيت.
        أندرويد يطلب ذلك لكل تطبيق لا يأتي من متجر.</p>
+
+    <p class="note"><strong>ماك يسألك مرة واحدة في البداية.</strong>
+       يقول macOS إنه لا يستطيع فحص التطبيق، لأن Apple لم تفحصه بعد (وذلك
+       يحتاج إلى حساب Apple مدفوع). افتحه مرة واحدة وأغلق الرسالة. ثم افتح
+       <em>إعدادات النظام</em> <span class="keep">(System Settings)</span>، واذهب إلى
+       <em>الخصوصية والأمان</em> <span class="keep">(Privacy &amp; Security)</span>، وانزل
+       واضغط <em>الفتح على أي حال</em> <span class="keep">(Open Anyway)</span> بجانب
+       المتصفح، ثم أكّد بكلمة المرور. بعدها يفتح مثل أي تطبيق آخر.</p>
 
     <p class="note"><strong>ملف التثبيت يعرض تحذيرا في المرة الأولى.</strong>
        يقول ويندوز إن الناشر غير معروف، لأن التطبيق لا يملك بعد شهادة توقيع
