@@ -11,6 +11,7 @@ browser and again when you open it, so nothing carries over. Nothing is kept
 unless you save it yourself.
 
 [**Download for Windows**](https://github.com/codershiyar/incognito-browser/releases/latest/download/IncognitoBrowserSetup.exe) &nbsp;·&nbsp;
+[**Download for Mac**](https://github.com/codershiyar/incognito-browser/releases/latest/download/IncognitoBrowser.dmg) &nbsp;·&nbsp;
 [**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.no.history.browser) &nbsp;·&nbsp;
 [**Website**](https://codershiyar.github.io/incognito-browser/)
 
@@ -36,7 +37,12 @@ card other people see that is hidden, not your own use of the browser.
 **Ads and trackers stopped.** Requests to ninety thousand known advertising
 and tracking domains never leave your device. Pages come in lighter, load
 faster and use less of your data. The list ships inside the app and is never
-fetched over the network.
+fetched over the network. On YouTube the adverts are taken out before the
+video starts, also the ones in the middle of a video.
+
+**Dark websites.** Switch it on and websites turn dark: sites with a dark
+design of their own use it, and the browser darkens the rest (on a Mac, the
+sites with their own dark design). Off unless you switch it on.
 
 **Popups wait for you.** Sites that open windows on their own, or bounce you
 somewhere you never asked to go, are held back and shown to you first. You
@@ -46,10 +52,11 @@ decide whether it opens.
 to a Samsung or LG over DLNA. Pages with several videos let you pick the one
 you want.
 
-**The same browser on your desktop.** A real Windows version, not a phone app
-in a window. It registers with Windows as a browser you can set as your
-default, opens files straight off your computer, and throws its entire
-profile away when you close it.
+**The same browser on your desktop.** Real Windows and Mac versions, not a
+phone app in a window. On Windows it registers as a browser you can set as
+your default; on both it opens files straight off your computer, asks where
+to save each download if you want, and throws everything away when you
+close it.
 
 ---
 
@@ -57,9 +64,10 @@ profile away when you close it.
 
 | | Version | Size | Needs |
 |---|---|---|---|
-| **Windows**, from the [Microsoft Store](https://apps.microsoft.com/detail/9NK6S94S6L21) | 1.1.17 | 15.2 MB | Windows 10 or 11, 64-bit |
-| **Windows**, as an installer | 1.1.17 | 11.5 MB | Windows 10 or 11, 64-bit |
-| **Android** | 1.1.16 | about 10 MB | Android 8.0 or newer |
+| **Windows**, from the [Microsoft Store](https://apps.microsoft.com/detail/9NK6S94S6L21) | 1.1.18 | 15.2 MB | Windows 10 or 11, 64-bit |
+| **Windows**, as an installer | 1.1.18 | 11.5 MB | Windows 10 or 11, 64-bit |
+| **Mac**, as a disk image | 1.1.18 | 24.1 MB | macOS 12 or newer, Apple chip or Intel |
+| **Android**, from [Google Play](https://play.google.com/store/apps/details?id=com.no.history.browser) | 1.1.18 | about 10 MB | Android 8.0 or newer |
 
 Free. No account, no sign-up, no server of ours for anything to be sent to.
 
@@ -71,21 +79,26 @@ program without one gets this, and it goes away as more people install it.
 From the [Microsoft Store](https://apps.microsoft.com/detail/9NK6S94S6L21) there is no warning, because Microsoft signs
 it there.
 
-If you would rather be certain the file is the one published here, check it
-before running:
-
-```powershell
-Get-FileHash .\IncognitoBrowserSetup.exe -Algorithm SHA256
-```
-
-It should read:
-
-```
-228271fe5aff9e5f16d4bda66c4853f5d10d305d459d31d050b1d0d0390ed186
-```
-
 The installer needs no administrator rights. It installs for your user only,
 adds a Start menu entry, and uninstalls cleanly from Windows Settings.
+
+### On a Mac
+
+**Install:** open the downloaded file and drag **Incognito Browser** to
+**Applications**.
+
+**If the Mac stops the first start:** some Macs say the app cannot be
+checked, because it is not yet checked by Apple. Open **System Settings >
+Privacy & Security**, scroll down and click **Open Anyway**. You only do
+this once.
+
+**Keep it in the Dock:** right-click its icon in the Dock and choose
+**Options > Keep in Dock**.
+
+**Remove it:** choose **Incognito Browser > Uninstall Incognito Browser** in
+the menu bar. It removes your settings and favorites, then shows the app in
+Finder to drag to the Trash. Only dragging the app to the Trash would leave
+your settings and favorites on the Mac.
 
 ---
 
